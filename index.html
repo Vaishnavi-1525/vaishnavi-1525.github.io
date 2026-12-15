@@ -378,32 +378,199 @@ var CERTS=[
 ['Software Developer Intern','Talent Battle · Dec 2024 – Jan 2025','Internship','talentbattle.pdf','talent_battle.png'],
 ['Desktop Application Development','Phoenix ACTM · Jul–Aug 2022','Internship','Phonix.pdf','phoenix.png'],
 ['S.Dot (Super Dream) Training','Ethnus · Jun–Jul 2025','Internship','Ethnus.pdf','ethnus.png']];
+
 var PROJ=[
-{t:'ClauseAI – an AI-powered Contract Risk Analysis System',tag:'Internship Project · Infosys Springboard · 2026',cat:'ai internship',short:'ClauseAI is designed to analyze legal contracts the way real-world professionals do.',ctx:'Internship Project · Infosys Springboard · Feb – May 2026',im:['clauseAi1','clauseAi2','clauseAi3'],
+
+{t:'ClauseAI – an AI-powered Contract Risk Analysis System',
+tag:'Internship Project · Infosys Springboard · 2026',
+cat:'ai internship',
+short:'ClauseAI is designed to analyze legal contracts the way real-world professionals do.',
+ctx:'Internship Project · Infosys Springboard · Feb – May 2026',
+im:['clauseAi1','clauseAi2','clauseAi3'],
 d:'ClauseAI is designed to analyze legal contracts the way real-world professionals do. Instead of relying on a single AI response, it uses a multi-agent pipeline where different AI agents simulate domain experts — Legal, Finance, Compliance, and Operations.',
-f:['Multi-Agent AI Architecture (LangGraph-based execution)','RAG-powered document understanding (Pinecone + embeddings)','Domain-wise risk detection (Legal, Finance, Compliance, Operations)','Clause-level risk extraction & highlighting','AI Chatbot: "Ask anything from your contract"','Smart summarization for quick decision-making','Dynamic risk scoring system','PDF & DOCX report generation with tone control','Firebase Authentication (Login/Register/Session)','User-based report history & downloads','Clean UI with real-time processing pipeline'],
-k:['Python','RAG Architecture','Pinecone','LangGraph','Gemini AI'],tech:['HTML','Tailwind CSS','Python Flask','APIs','RAG: Pinecone','JavaScript','Sentence Transformers','Google Gemini + Groq (LLaMA 3)','LangGraph'],
-r:'Full Stack AI Developer (Backend + Frontend + AI Architecture)',o:'The project automates contract analysis by using a multi-agent AI system that understands, analyzes, and identifies risks across legal, financial, compliance, and operational domains. It processes documents using RAG, highlights risky clauses, generates structured reports (PDF/DOCX), and allows users to interact with their contracts through an AI chatbot for real-time insights.'},
-{t:'GramLink-AI: Intelligent Rural Governance and Citizen Connect System',tag:'Academic Final Year Engineering project',cat:'ai web academic',short:'An AI-powered platform connecting villages with government services and information',ctx:'Academic Project · Final Year Engineering Project',im:['gramlinkai','gramlinkai2','gramlinkai3'],
+f:[
+'Multi-Agent AI Architecture (LangGraph-based execution)',
+'RAG-powered document understanding (Pinecone + embeddings)',
+'Domain-wise risk detection (Legal, Finance, Compliance, Operations)',
+'Clause-level risk extraction & highlighting',
+'AI Chatbot: "Ask anything from your contract"',
+'Smart summarization for quick decision-making',
+'Dynamic risk scoring system',
+'PDF & DOCX report generation with tone control',
+'Firebase Authentication (Login/Register/Session)',
+'User-based report history & downloads',
+'Clean UI with real-time processing pipeline'
+],
+k:['Python','RAG Architecture','Pinecone','LangGraph','Gemini AI'],
+tech:['HTML','Tailwind CSS','Python Flask','APIs','RAG: Pinecone','JavaScript','Sentence Transformers','Google Gemini + Groq (LLaMA 3)','LangGraph'],
+r:'Full Stack AI Developer (Backend + Frontend + AI Architecture)',
+o:'The project automates contract analysis by using a multi-agent AI system that understands, analyzes, and identifies risks across legal, financial, compliance, and operational domains. It processes documents using RAG, highlights risky clauses, generates structured reports (PDF/DOCX), and allows users to interact with their contracts through an AI chatbot for real-time insights.'
+},
+
+{t:'GramLink-AI: Intelligent Rural Governance and Citizen Connect System',
+tag:'Academic Final Year Engineering project',
+cat:'ai web academic',
+short:'An AI-powered platform connecting villages with government services and information',
+ctx:'Academic Project · Final Year Engineering Project',
+im:['gramlinkai','gramlinkai2','gramlinkai3'],
 d:'GramLink AI is an AI-powered digital governance platform that helps rural citizens access government schemes, submit grievances, track village projects, find jobs, and stay informed through a simple, multilingual interface.',
-f:['AI-powered chatbot for instant citizen queries','Real-time grievance submission and status tracking','Government scheme discovery with personalized suggestions','Village project progress updates with photos and documents','Multi-language support (Marathi, Hindi, English)','Event management and citizen registration','Transparent fund allocation and utilization tracking','Admin dashboard for managing users, schemes, grievances, and jobs','Reports & statistics with charts and downloadable formats','Copyright registered with the Government of India (Certificate No. LD-20260197609)'],
-k:['HTML / CSS','Deep Learning','MySQL DB'],tech:['JAVA','CSS','HTML','FIREBASE','MYSQL','BiLSTM Algorithm','Deep Learning'],r:'Team Lead, Front + Back end Developer',
-o:'GramLink AI empowers rural citizens to access government schemes, submit grievances, track village projects, and stay informed through a simple, multilingual platform. It enhances transparency, citizen engagement, and efficiency in local governance using AI-powered assistance and real-time updates.'},
-{t:'Personal Portfolio Website',tag:'Personal project',cat:'web personal',short:'A modern, responsive portfolio site showcasing my skills, experience, and projects',ctx:'Independent Project',im:['portfolio1','portfolio2','portfolio3'],
+f:[
+'AI-powered chatbot for instant citizen queries',
+'Real-time grievance submission and status tracking',
+'Government scheme discovery with personalized suggestions',
+'Village project progress updates with photos and documents',
+'Multi-language support (Marathi, Hindi, English)',
+'Event management and citizen registration',
+'Transparent fund allocation and utilization tracking',
+'Admin dashboard for managing users, schemes, grievances, and jobs',
+'Reports & statistics with charts and downloadable formats',
+'Copyright registered with the Government of India (Certificate No. LD-20260197609)'
+],
+k:['HTML / CSS','Deep Learning','MySQL DB'],
+tech:['JAVA','CSS','HTML','FIREBASE','MYSQL','BiLSTM Algorithm','Deep Learning'],
+r:'Team Lead, Front + Back end Developer',
+o:'GramLink AI empowers rural citizens to access government schemes, submit grievances, track village projects, and stay informed through a simple, multilingual platform. It enhances transparency, citizen engagement, and efficiency in local governance using AI-powered assistance and real-time updates.'
+},
+
+{
+t:'DevLens-AI – Intelligent QA Automation & Defect Intelligence Platform',
+tag:'Personal Project · In Progress · 2026',
+cat:'ai web personal',
+short:'An intelligent QA automation platform connecting software requirements, browser testing, and evidence-based defect analysis.',
+ctx:'Personal Project · Active Development · 2026',
+im:['devlens1','devlens2','devlens3'],
+
+d:'DevLens-AI is a web-based QA automation and defect intelligence platform designed to improve the software testing lifecycle. It allows QA engineers to provide website URLs, requirement documents, and natural-language testing instructions. The platform processes requirement documents, generates structured test cases, maps them to requirements, and executes approved scenarios using Playwright browser automation. Its long-term vision is to connect requirement intelligence, autonomous application exploration, test execution, defect investigation, and developer collaboration through an intelligent QA workflow.',
+
+f:[
+'Interactive QA Dashboard for test planning, test executions, and bug reports',
+'Website-Based Test Planning using URLs and natural-language testing instructions',
+'Multi-Document Requirement Upload supporting PDF, DOCX, TXT, CSV, and XLSX',
+'Requirement Document Text Extraction using Apache Tika',
+'Rule-Based Test Case Generation from requirement documents',
+'Requirement Identifier Extraction and test case mapping',
+'Test Case Readiness Validation and human approval workflow',
+'Java Playwright and Chromium-based browser test execution',
+'Action-Based Browser Automation including navigation, form filling, clicks, and assertions',
+'Execution Result Tracking with passed and failed test cases',
+'Bug Report Foundation with severity, priority, and failure evidence capture',
+'In Progress: Improving requirement-to-application mapping and execution reliability',
+'In Progress: Strengthening defect reporting and backend architecture',
+'Planned: Requirement Intelligence Agent for understanding functional requirements and acceptance criteria',
+'Planned: Autonomous Application Exploration Agent for discovering pages, forms, controls, and workflows',
+'Planned: Intelligent Test Design Agent for generating positive, negative, boundary, and exploratory scenarios',
+'Planned: Execution Agent for coordinating grounded browser test execution',
+'Planned: Defect Intelligence Agent for evidence-based failure investigation and probable root cause analysis',
+'Planned: Self-Healing Agent for identifying broken automation locators and proposing safe recovery',
+'Planned: Regression Agent for selecting and executing relevant tests after application changes',
+'Planned: Requirement–Application Mismatch Detection',
+'Planned: Evidence-Based Defect Analysis using screenshots, traces, and logs',
+'Planned: Developer Collaboration with Jira/GitHub integration',
+'Planned: Automated Defect Retesting and Requirement Traceability',
+'Planned: Hybrid AI Provider Architecture using OpenAI, Gemini, and Grok',
+'Planned: Token Budget Management and structured context handoff between AI providers',
+'Planned: PostgreSQL persistence and project intelligence'
+],
+
+k:['Java','Spring Boot','Playwright','Apache Tika','AI Automation'],
+
+tech:[
+'Java 21',
+'Spring Boot',
+'Maven',
+'REST APIs',
+'Playwright Java',
+'Chromium',
+'Apache Tika',
+'HTML5',
+'CSS3',
+'Bootstrap 5',
+'JavaScript',
+'Git & GitHub',
+'OpenAI API (Planned)',
+'Google Gemini API (Planned)',
+'xAI Grok API (Planned)',
+'PostgreSQL (Planned)',
+'RAG & Vector Database (Planned)'
+],
+
+r:'Solo Developer – Backend Development, Frontend Development, QA Automation & AI System Architecture',
+
+o:'Developing an end-to-end requirements-grounded QA platform that connects software requirements with actual application behavior. The current implementation includes document processing, structured test planning, requirement mapping, human approval, Playwright execution, and bug-report foundations. Future development focuses on autonomous exploration, multi-agent AI orchestration, intelligent defect investigation, developer collaboration, and automated retesting.'
+},
+
+{t:'Personal Portfolio Website',
+tag:'Personal project',
+cat:'web personal',
+short:'A modern, responsive portfolio site showcasing my skills, experience, and projects',
+ctx:'Independent Project',
+im:['portfolio1','portfolio2','portfolio3'],
 d:'A fully responsive personal portfolio website showcasing my education, professional experience, skills, certifications, and projects — designed with a modern dark UI and smooth scroll interactions, built and deployed via GitHub Pages.',
-f:['Responsive, mobile-first layout across all sections','Smooth scroll navigation with active section highlighting','Dynamic project showcase with detailed modal view for each project','Animated skill progress bars and scroll-reveal animations','Filterable certificate gallery with PDF preview','Command palette (Ctrl+K) and "Ask about Vaishnavi" assistant','Contact form for direct outreach'],
-k:['HTML / CSS','JavaScript','Tailwind CSS'],tech:['HTML','CSS','JavaScript','Tailwind CSS','GitHub Pages'],r:'Solo Designer & Developer',
-o:'Built end-to-end to present my technical background, projects, and experience professionally to recruiters and collaborators. Serves as a live, continuously updated showcase of my growth as a developer.'},
-{t:'Alumnio: Alumni Tracking System',tag:'Academic Final Year Diploma project',cat:'web academic',short:'Alumnio is a platform to manage and connect alumni with their college.',ctx:'Academic Project · Diploma Final Year Project',im:['alumni1','alumni2','alumni3'],
+f:[
+'Responsive, mobile-first layout across all sections',
+'Smooth scroll navigation with active section highlighting',
+'Dynamic project showcase with detailed modal view for each project',
+'Animated skill progress bars and scroll-reveal animations',
+'Filterable certificate gallery with PDF preview',
+'Command palette (Ctrl+K) and "Ask about Vaishnavi" assistant',
+'Contact form for direct outreach'
+],
+k:['HTML / CSS','JavaScript','Tailwind CSS'],
+tech:['HTML','CSS','JavaScript','Tailwind CSS','GitHub Pages'],
+r:'Solo Designer & Developer',
+o:'Built end-to-end to present my technical background, projects, and experience professionally to recruiters and collaborators. Serves as a live, continuously updated showcase of my growth as a developer.'
+},
+
+{t:'Alumnio: Alumni Tracking System',
+tag:'Academic Final Year Diploma project',
+cat:'web academic',
+short:'Alumnio is a platform to manage and connect alumni with their college.',
+ctx:'Academic Project · Diploma Final Year Project',
+im:['alumni1','alumni2','alumni3'],
 d:'Alumni Tracking System is a web-based platform that allows colleges to manage and maintain alumni records, enabling secure registration, profile updates, networking among alumni and students, and sharing of news, events, and achievements to strengthen engagement with the institution.',
-f:['Role-based access control for Admin, Alumni, and Students','Alumni registration with personal, academic, and professional details','Profile management allowing updates and edits by alumni','Searchable alumni and student directory for easy networking','News and event management for announcements and college activities','Achievements gallery to highlight alumni and institutional milestones','Mentorship and guidance features connecting alumni with current students','Secure data storage with privacy controls and restricted access','Interactive dashboards for Admin and Alumni to track activities','Email notifications and updates for events, news, and announcements'],
-k:['HTML / CSS','PHP','MySQL'],tech:['HTML','CSS','JavaScript','Bootstrap','MySQL','PHP','Apache'],r:'Frontend + Backend Developer',
-o:'The system enables colleges to efficiently manage alumni data, improve engagement through networking, events, and mentorship, and provides a secure, organized platform for maintaining long-term alumni relationships.'},
-{t:'Traffic Congestion Predictor',tag:'Internship Project · Talent Battle · Dec 2024',cat:'ai web internship',short:'A Traffic Congestion Predictor forecasts traffic to help avoid jams.',ctx:'Internship Project · Talent Battle Ltd. · Dec 2024 – Jan 2025',im:['traffic1','traffic2','traffic3'],
+f:[
+'Role-based access control for Admin, Alumni, and Students',
+'Alumni registration with personal, academic, and professional details',
+'Profile management allowing updates and edits by alumni',
+'Searchable alumni and student directory for easy networking',
+'News and event management for announcements and college activities',
+'Achievements gallery to highlight alumni and institutional milestones',
+'Mentorship and guidance features connecting alumni with current students',
+'Secure data storage with privacy controls and restricted access',
+'Interactive dashboards for Admin and Alumni to track activities',
+'Email notifications and updates for events, news, and announcements'
+],
+k:['HTML / CSS','PHP','MySQL'],
+tech:['HTML','CSS','JavaScript','Bootstrap','MySQL','PHP','Apache'],
+r:'Frontend + Backend Developer',
+o:'The system enables colleges to efficiently manage alumni data, improve engagement through networking, events, and mentorship, and provides a secure, organized platform for maintaining long-term alumni relationships.'
+},
+
+{t:'Traffic Congestion Predictor',
+tag:'Internship Project · Talent Battle · Dec 2024',
+cat:'ai web internship',
+short:'A Traffic Congestion Predictor forecasts traffic to help avoid jams.',
+ctx:'Internship Project · Talent Battle Ltd. · Dec 2024 – Jan 2025',
+im:['traffic1','traffic2','traffic3'],
 d:'Traffic Congestion Predictor is a web application that allows users to predict traffic congestion levels (Low, Medium, High) based on inputs like time, location, and weather conditions. It helps commuters plan their travel by providing quick, real-time traffic predictions.',
-f:['Predicts traffic congestion levels as Low, Medium, or High','Accepts user input for time, location, and weather conditions','Real-time prediction to help commuters plan their travel','Stores traffic data for analysis and future reference','Provides clear and simple user interface','Handles invalid or missing inputs with error checks','Uses conditional logic and algorithms for accurate predictions','Easy to update with new locations or traffic patterns','Lightweight application requiring minimal system resources'],
-k:['HTML / CSS',"API's",'Python Flask'],tech:['HTML','CSS','Python Flask','APIs','Machine Learning Libraries','JavaScript','Bootstrap'],r:'Team Lead, Backend + Frontend Developer',
-o:'The project predicts traffic congestion in a city (like Nashik) based on real-time weather data, location, and time, and displays live traffic congestion on Google Maps.'}];
+f:[
+'Predicts traffic congestion levels as Low, Medium, High',
+'Accepts user input for time, location, and weather conditions',
+'Real-time prediction to help commuters plan their travel',
+'Stores traffic data for analysis and future reference',
+'Provides clear and simple user interface',
+'Handles invalid or missing inputs with error checks',
+'Uses conditional logic and algorithms for accurate predictions',
+'Easy to update with new locations or traffic patterns',
+'Lightweight application requiring minimal system resources'
+],
+k:['HTML / CSS',"API's",'Python Flask'],
+tech:['HTML','CSS','Python Flask','APIs','Machine Learning Libraries','JavaScript','Bootstrap'],
+r:'Team Lead, Backend + Frontend Developer',
+o:'The project predicts traffic congestion in a city (like Nashik) based on real-time weather data, location, and time, and displays live traffic congestion on Google Maps.'
+}
+
+];
 
 /* ===== RENDER ===== */
 $('#nav').innerHTML=NAV.map(function(n){return '<a class="nl" href="#'+n.toLowerCase()+'">'+n+'</a>'}).join('');
